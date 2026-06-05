@@ -1,0 +1,320 @@
+{
+  "today_count": 11,
+  "today_date": "2026-06-03",
+  "total_eps": 35388,
+  "last_speed": "2.4 MB/s",
+  "recent": [
+    {
+      "name": "今天的五年二班",
+      "type": "下载",
+      "status": "⚠️ 12/18",
+      "time": "今天 22:53"
+    },
+    {
+      "name": "佐贺偶像是传奇",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 23:33"
+    },
+    {
+      "name": "佐贺偶像是传奇 复仇",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 00:16"
+    },
+    {
+      "name": "女友成堆",
+      "type": "下载",
+      "status": "⚠️ 8/12",
+      "time": "今天 00:39"
+    },
+    {
+      "name": "南家三姐妹 饭后甜点",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 00:40"
+    },
+    {
+      "name": "南家三姐妹 久候多时",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 00:41"
+    },
+    {
+      "name": "今天的五年二班",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 09:20"
+    },
+    {
+      "name": "女友成堆",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 09:30"
+    },
+    {
+      "name": "南家三姐妹 饭后甜点",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 09:33"
+    },
+    {
+      "name": "南家三姐妹 久候多时",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 09:35"
+    },
+    {
+      "name": "农林",
+      "type": "下载",
+      "status": "⚠️ 2/12",
+      "time": "今天 12:05"
+    },
+    {
+      "name": "后街女孩",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 12:19"
+    },
+    {
+      "name": "钢铁新娘",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 12:36"
+    },
+    {
+      "name": "腹黑妹妹控兄记",
+      "type": "下载",
+      "status": "⚠️ 8/13",
+      "time": "今天 13:04"
+    },
+    {
+      "name": "搞姬日常",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 13:09"
+    },
+    {
+      "name": "怪人开发部的黑井津",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 14:01"
+    },
+    {
+      "name": "古见同学有交流障碍症 第二季",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 14:30"
+    },
+    {
+      "name": "农林",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 15:19"
+    },
+    {
+      "name": "少女与战车",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 15:25"
+    },
+    {
+      "name": "后街女孩",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 16:33"
+    },
+    {
+      "name": "钢铁新娘",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 17:16"
+    },
+    {
+      "name": "腹黑妹妹控兄记",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 17:27"
+    },
+    {
+      "name": "魔术学姐",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 22:21"
+    },
+    {
+      "name": "魔女的使命",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 23:38"
+    },
+    {
+      "name": "我被绑架到贵族女校当「庶民样本」",
+      "type": "下载",
+      "status": "⚠️ 16/18",
+      "time": "今天 00:36"
+    },
+    {
+      "name": "我的脑内选项正在全力妨碍学园恋爱喜剧",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 01:32"
+    },
+    {
+      "name": "妄想学生会＊",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 02:51"
+    },
+    {
+      "name": "超元气三姐妹 增量中！",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 03:14"
+    },
+    {
+      "name": "妄想学生会",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 04:04"
+    },
+    {
+      "name": "万事屋斋藤、到异世界",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 04:46"
+    },
+    {
+      "name": "漫画家和助手",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 05:09"
+    },
+    {
+      "name": "群聚一堂！西顿学园",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 05:48"
+    },
+    {
+      "name": "我被绑架到贵族女校当「庶民样本」",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 09:12"
+    },
+    {
+      "name": "我被绑架到贵族女校当「庶民样本」",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 09:23"
+    },
+    {
+      "name": "听着这电波",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 13:20"
+    },
+    {
+      "name": "笨拙之极的上野",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 13:33"
+    },
+    {
+      "name": "山田君与7个魔女",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 14:06"
+    },
+    {
+      "name": "属性同好会",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 14:33"
+    },
+    {
+      "name": "扑杀天使朵库萝",
+      "type": "下载",
+      "status": "❌ 失败",
+      "time": "今天 22:08",
+      "url": "https://anime.xifanacg.com/bangumi/285.html"
+    },
+    {
+      "name": "扑杀天使朵库萝",
+      "type": "下载",
+      "status": "⚠️ 4/6",
+      "time": "今天 22:24",
+      "url": "https://anime.xifanacg.com/bangumi/285.html"
+    },
+    {
+      "name": "告诉我！辣妹子酱",
+      "type": "下载",
+      "status": "⚠️ 6/13",
+      "time": "今天 22:26",
+      "url": "https://anime.xifanacg.com/bangumi/310.html"
+    },
+    {
+      "name": "不要欺负我，长瀞同学 二次攻击",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 23:26",
+      "url": "https://anime.xifanacg.com/bangumi/235.html"
+    },
+    {
+      "name": "不要欺负我，长瀞同学",
+      "type": "下载",
+      "status": "⚠️ 11/12",
+      "time": "今天 23:48",
+      "url": "https://anime.xifanacg.com/bangumi/234.html"
+    },
+    {
+      "name": "4个人各自有着自己的秘密",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 00:00",
+      "url": "https://anime.xifanacg.com/bangumi/219.html"
+    },
+    {
+      "name": "笑园漫画大王",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 01:09",
+      "url": "https://anime.xifanacg.com/bangumi/183.html"
+    },
+    {
+      "name": "我不受欢迎，怎么想都是你们的错！",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 01:34",
+      "url": "https://anime.xifanacg.com/bangumi/179.html"
+    },
+    {
+      "name": "暗杀教室 第二季",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 03:22",
+      "url": "https://anime.xifanacg.com/bangumi/166.html"
+    },
+    {
+      "name": "暗杀教室",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 03:31",
+      "url": "https://anime.xifanacg.com/bangumi/159.html"
+    },
+    {
+      "name": "扑杀天使朵库萝",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 10:40",
+      "url": "https://anime.xifanacg.com/bangumi/285.html"
+    },
+    {
+      "name": "告诉我！辣妹子酱",
+      "type": "下载",
+      "status": "✅ 完成",
+      "time": "今天 10:43",
+      "url": "https://anime.xifanacg.com/bangumi/310.html"
+    }
+  ]
+}
